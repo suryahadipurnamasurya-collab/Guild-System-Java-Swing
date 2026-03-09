@@ -1,18 +1,14 @@
-## Getting Started
+# Guild System Java Swing 🎮
+Tugas Pemrograman Berorientasi Objek (PBO).
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Fitur Utama:
+- **GUI (Java Swing):** Antarmuka interaktif dengan window dan tombol.
+- **Inheritance:** Implementasi Hero, Warrior, Mage, dan Assassin.
+- **Battle Arena:** Simulasi perang acak dengan animasi teks.
+- **Sorting & Searching:** Mengelola data berdasarkan NIM dan Power.
 
-## Folder Structure
+## Cara Menjalankan:
+1. Compile: `javac GuildSystemSuryahadi.java`
+2. Run: `java GuildSystemSuryahadi`
 
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+**Dibuat oleh:** Suryahadi Purnama (25051204402)
